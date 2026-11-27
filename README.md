@@ -1,60 +1,20 @@
-# Scaling Advisor
+# Scaling Advisor Website
 
-Personalized infrastructure scaling recommendations powered by AI and real-time metrics.
+> Status: Archived — consolidated into [OpsScale AI](https://github.com/aaronjames18005/OpsScale-AI).
 
-## ✨ Features
-- GitHub OAuth login via Convex Auth
-- Responsive dashboard with Tailwind + shadcn/ui
-- Full-stack type safety with Convex
-- CI/CD, testing, and error monitoring ready
+This repository preserves an earlier scaling-advisor website prototype. It is superseded by OpsScale AI, which contains the maintained frontend concept.
 
-## 🛠️ Tech Stack
-- **Frontend**: React + Vite + TypeScript + Tailwind v4
-- **UI**: shadcn/ui + Framer Motion
-- **Backend**: Convex (database + auth + serverless)
-- **Routing**: TanStack Router
-- **Testing**: Vitest + React Testing Library
-- **CI**: GitHub Actions
-- **Monitoring**: Sentry
+## Architecture
 
-## 🚀 Setup
-
-1. Clone repo
-   ```bash
-   git clone https://github.com/your-username/scaling-advisor.git
-   cd scaling-advisor
-   ```
-
-2. Install dependencies
-   ```bash
-   pnpm install
-   ```
-
-3. Set up environment
-   ```bash
-   cp .env.example .env.local
-   # Fill in values from Convex dashboard + GitHub OAuth
-   ```
-
-4. Run dev server
-   ```bash
-   pnpm dev
-   ```
-
-5. Build for production
-   ```bash
-   pnpm build
-   ```
-
-## 🧪 Testing
-```bash
-pnpm test          # watch mode
-pnpm test:ci       # single run
+```mermaid
+flowchart LR
+  Browser[React app] --> Pages[Landing + dashboard]
+  Pages --> Backend[Convex prototype]
+  Pages --> Advisor[Scaling guidance UI]
 ```
 
-## 📦 Deployment
-- Frontend: Vercel / Netlify
-- Backend: `npx convex deploy`
+## Archived status
 
-> See `ARCHITECTURE.md` for full system design.
+No further development is planned here. The published URL formerly associated with this prototype returned 404 and is not listed as a demo. Use OpsScale AI for the current work.
 
+Built by [Aaron James](https://www.linkedin.com/in/aaron-james-9703a6388/).
